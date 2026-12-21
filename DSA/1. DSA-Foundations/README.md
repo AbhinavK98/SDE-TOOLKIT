@@ -11,6 +11,7 @@ If you master these foundations, patterns on LeetCode become much easier to reco
 
 A permanent revision guide covering:
 
+- Python basics revision (45–60 min refresher)
 - How to think in DSA
 - Time and space complexity
 - Recursion (deep dive)
@@ -28,6 +29,7 @@ Every topic answers: **WHY**, **HOW**, **WHEN**, **WHAT**.
 
 | Step | Topic | Why first? |
 |------|-------|------------|
+| 0 | [Python Basics Revision](00_Python_Basics_Revision/README.md) | 45–60 min refresher to read & write Python code first |
 | 1 | [How To Think In DSA](01_How_To_Think_In_DSA/README.md) | Build problem-solving habits |
 | 2 | [Time & Space Complexity](02_Time_And_Space_Complexity/README.md) | Measure and compare solutions |
 | 3 | [Recursion](03_Recursion/README.md) | Foundation for trees, graphs, backtracking |
@@ -54,6 +56,7 @@ After foundations, move to pattern-based practice: [Arrays track](../Arrays/READ
 
 ## Progress Checklist
 
+- [ ] I can write basic Python (variables, loops, dicts/sets, functions).
 - [ ] I can explain any algorithm in plain English.
 - [ ] I can derive Big O without memorizing formulas.
 - [ ] I can trace recursion on paper (call stack + returns).
@@ -77,6 +80,7 @@ After foundations, move to pattern-based practice: [Arrays track](../Arrays/READ
 
 ```
 DSA-Foundations/
+├── 00_Python_Basics_Revision/
 ├── 01_How_To_Think_In_DSA/
 ├── 02_Time_And_Space_Complexity/
 ├── 03_Recursion/

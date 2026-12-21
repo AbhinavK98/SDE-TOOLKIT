@@ -5,7 +5,7 @@
     - Terms like pair, target, duplicate, subarray, window, range sum
     - Constraints pushing from O(n^2) to O(n)
 
-    ## Complexities
+    ## ComplexitiesTeri Kami Hai
 
     | Problem | Brute | Typical Optimal |
     |---|---|---|
@@ -33,7 +33,7 @@
     ```
 
     ```python
-    # Two pointers template
+    # Two pointers templateAffair
     left, right = 0, len(nums) - 1
     while left < right:
         current = nums[left] + nums[right]
