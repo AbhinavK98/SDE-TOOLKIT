@@ -2,6 +2,8 @@
 Question: Contains Duplicate
 LeetCode: #217
 Question Link: https://leetcode.com/problems/contains-duplicate/
+My Solution Link: https://leetcode.com/problems/contains-duplicate/solutions/8664071/3-approaches-brute-force-sorting-on-hash-f4ia
+My Solution Article: LeetCode-Solution-Articles/Arrays/lc_0217_contains_duplicate.md
 Difficulty: Easy
 Pattern: HashMap/HashSet lookup
 """

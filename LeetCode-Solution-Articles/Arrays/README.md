@@ -1,0 +1,7 @@
+# Arrays — LeetCode Solution Articles
+
+| # | Problem | Pattern | Article | Published LeetCode Link | Practice Code |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | HashMap Complement | [lc_0001_two_sum.md](lc_0001_two_sum.md) | [LeetCode Solution](https://leetcode.com/problems/two-sum/solutions/8662230/python3-brute-force-to-optimal-on-hash-m-013z/) | [q01_lc_0001_two_sum.py](../../DSA/2.%20Arrays/01_HashMap_Complement/02_questions/q01_lc_0001_two_sum.py) |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two pointers on sorted array | [lc_0167_two_sum_ii.md](lc_0167_two_sum_ii.md) | [LeetCode Solution](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/solutions/8664086/3-approaches-brute-force-hashmap-o1-spac-hj24/) | [q03_lc_0167_two_sum_ii.py](../../DSA/2.%20Arrays/01_HashMap_Complement/02_questions/q03_lc_0167_two_sum_ii.py) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | HashMap/HashSet lookup | [lc_0217_contains_duplicate.md](lc_0217_contains_duplicate.md) | [LeetCode Solution](https://leetcode.com/problems/contains-duplicate/solutions/8664071/3-approaches-brute-force-sorting-on-hash-f4ia) | [q02_lc_0217_contains_duplicate.py](../../DSA/2.%20Arrays/01_HashMap_Complement/02_questions/q02_lc_0217_contains_duplicate.py) |

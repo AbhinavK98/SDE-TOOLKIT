@@ -1,7 +1,9 @@
 """
 Question: Two Sum II - Input Array Is Sorted
 LeetCode: #167
-Question Link: https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+Question Link:  leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+My Solution Link: https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/solutions/8664086/3-approaches-brute-force-hashmap-o1-spac-hj24/
+My Solution Article: LeetCode-Solution-Articles/Arrays/lc_0167_two_sum_ii.md
 Difficulty: Medium
 Pattern: Two pointers on sorted array
 """

@@ -2,6 +2,8 @@
 Question: Two Sum
 LeetCode: #1
 Question Link: https://leetcode.com/problems/two-sum/
+My Solution Link: https://leetcode.com/problems/two-sum/solutions/8662230/python3-brute-force-to-optimal-on-hash-m-013z/
+My Solution Article: LeetCode-Solution-Articles/Arrays/lc_0001_two_sum.md
 Difficulty: Easy
 Pattern: HashMap Complement
 
